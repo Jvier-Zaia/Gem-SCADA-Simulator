@@ -1,0 +1,5 @@
+id,timestamp,gem_name,ideal_temp,ideal_pressure,final_defects,final_quality
+1,2026-06-25 02:08:53,Esmeralda,580.0,1500.0,500,0.0
+2,2026-06-25 02:33:42,Zafiro Azul,2050.0,1.0,500,0.0
+3,2026-06-25 02:37:12,Rubí,2050.0,1.0,437,0.0
+4,2026-06-25 02:44:39,Zafiro Verde,2050.0,1.0,500,0.0
